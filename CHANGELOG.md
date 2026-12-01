@@ -3,6 +3,19 @@
 Production deployments of www.jabranandco.com. Newest first.
 Rollback any release with Vercel → Deployments → the previous one → Instant Rollback.
 
+## 2026-12-01 — PR #6 — logo without the dark edge
+
+Rollback target: the previous production deployment
+`jabran-and-co-website-63axihknv-jabranandcoprojects.vercel.app` (`54dea49`).
+
+- `logo-full.png`, `letterhead-logo.png`: the 1-2 px blackish rim around the
+  gold is removed (it showed on white: client emails, printed invoices,
+  quotations, receipts and reports). Same names and 500 x 318 size; no page,
+  CRM screen or email template edited. The silver "JABRAN & CO" line in
+  `logo-full.png` is unchanged.
+- Images are cached for 7 days, so returning visitors see the new logo after
+  their cache expires or a hard refresh.
+
 ## 2026-11-12 — `8a8196b` (`dpl_8RjmYGSeN8KqxYhJ7nFVZVreVhVu`) — backend hardening
 
 Rollback target: `dpl_AQNnYekryRCKmKS374ELKwNAkHC3` (`655ff86`). Live smoke test
